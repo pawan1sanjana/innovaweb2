@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <title>CoCoWeL | OUSL Agri Innovations Hub</title>
+    <meta name="description" content="Revolutionary herbal jelly dessert from CoCoWeL - OUSL Agri Innovations Hub">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <link rel="icon" type="image/png" sizes="56x56" href="images/icon.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Core Styles -->
+    <link rel="stylesheet" href="globals.css">
+    <link rel="stylesheet" href="loader.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0ea5e9',
+                        secondary: '#6366f1',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+
+<body class="bg-slate-50 dark:bg-slate-950 transition-colors duration-500 overflow-x-hidden">
+
+    <!-- Navigation -->
+    <header class="fixed top-0 w-full z-50 transition-all duration-300 px-4 py-4" id="main-nav">
+        <div class="max-w-7xl mx-auto">
+            <nav
+                class="premium-glass rounded-2xl md:rounded-full px-6 py-3 flex items-center justify-between shadow-lg">
+                <div class="flex items-center gap-4">
+                    <a href="index.html" class="flex items-center gap-3 group">
+                        <div class="relative">
+                            <img src="images/ousl-logo.png" alt="OUSL" class="h-10 w-auto object-contain">
+                            <div
+                                class="absolute -inset-2 bg-primary/20 blur-xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity">
+                            </div>
+                        </div>
+                        <div class="hidden sm:block border-l border-slate-300 dark:border-slate-700 h-8 mx-1"></div>
+                        <img src="images/logo-black.png" alt="Innova"
+                            class="h-8 w-auto object-contain hidden sm:block dark:hidden">
+                        <img src="images/innova-logo.png" alt="Innova"
+                            class="h-8 w-auto object-contain hidden dark:sm:block">
+                        <div class="flex flex-col">
+                            <span class="text-xl font-bold premium-gradient-text">INNOVA</span>
+                            <span
+                                class="text-[10px] text-slate-500 dark:text-slate-400 uppercase tracking-widest font-semibold leading-none">OUSL
+                                Agri Hub</span>
+                        </div>
+                    </a>
+                </div>
+
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="index.html"
+                        class="text-sm font-medium hover:text-primary transition-colors dark:text-slate-300">Home</a>
+                    <a href="index.html#innovations"
+                        class="text-sm font-medium hover:text-primary transition-colors dark:text-slate-300">Innovations</a>
+
+                    <div class="h-4 w-px bg-slate-200 dark:bg-slate-800"></div>
+
+                    <div id="themeToggle" class="theme-switch" aria-label="Toggle Theme">
+                        <div class="theme-switch-thumb">
+                            <i class="fas fa-sun dark:hidden"></i>
+                            <i class="fas fa-moon hidden dark:inline"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mobile Toggle -->
+                <div class="flex items-center gap-4 md:hidden">
+                    <div id="mobileThemeToggle" class="theme-switch" aria-label="Toggle Theme">
+                        <div class="theme-switch-thumb">
+                            <i class="fas fa-sun dark:hidden"></i>
+                            <i class="fas fa-moon hidden dark:inline"></i>
+                        </div>
+                    </div>
+                    <a href="index.html" class="p-2 text-xl" aria-label="Home">
+                        <i class="fas fa-house"></i>
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="home"
+        class="min-h-screen flex items-center justify-center relative bg-slate-50 dark:bg-slate-950 transition-colors">
+        <div class="container mx-auto px-4 text-center relative z-10 reveal">
+            <h1 class="text-6xl md:text-8xl font-black premium-gradient-text mb-6">CoCoWeL</h1>
+            <p class="text-2xl md:text-3xl text-gray-700 dark:text-gray-300 mb-4">The Herbal Dessert Revolution</p>
+            <p class="text-lg md:text-xl text-gray-600 dark:text-gray-400 mb-8 max-w-2xl mx-auto">Creamy Jelly Pudding
+                Blended with Welpenala & Coconut – A Balanced, Nourishing, Energy-Boosting Treat</p>
+            <a href="#product-overview"
+                class="inline-block bg-gradient-to-r from-blue-500 to-indigo-600 text-white px-8 py-4 rounded-full text-lg font-semibold shadow-xl hover:shadow-2xl hover:scale-105 transition-all duration-300">
+                Discover More <i class="fas fa-arrow-right ml-2"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Product Overview -->
+    <section id="product-overview" class="py-24 bg-white dark:bg-slate-900 transition-colors">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="reveal">
+                <h2 class="text-4xl font-bold mb-6 premium-gradient-text">Product Overview</h2>
+                <p class="text-slate-600 dark:text-slate-400 text-lg leading-relaxed mb-6">
+                    Wel Jelly is an innovative herbal dessert formulated with <b>Welpenala (Cardiospermum
+                        halicacabum)</b> extract, enriched with coconut milk and kithul flour. Blended with natural
+                    sweeteners and set with gelatin, it combines the healing properties of Ayurveda with the nutritional
+                    richness of Sri Lankan ingredients.
+                </p>
+            </div>
+            <div class="reveal">
+                <img src="images/wel-jelly.jpg" alt="Wel Jelly Product" class="rounded-3xl shadow-2xl w-full h-auto">
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section id="benefits" class="py-24 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 reveal">Key Benefits</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="premium-glass p-8 rounded-2xl reveal">
+                    <h3 class="font-bold text-xl mb-4 text-primary">Medicinal Value</h3>
+                    <p class="text-slate-400">Traditionally used to relieve joint pain, inflammation, cough, and asthma.
+                        Rich in antioxidants.</p>
+                </div>
+                <div class="premium-glass p-8 rounded-2xl reveal">
+                    <h3 class="font-bold text-xl mb-4 text-primary">Nutrient-rich</h3>
+                    <p class="text-slate-400">Source of healthy fats, lauric acid, and minerals from coconut milk
+                        supporting heart health.</p>
+                </div>
+                <div class="premium-glass p-8 rounded-2xl reveal">
+                    <h3 class="font-bold text-xl mb-4 text-primary">Energy Boost</h3>
+                    <p class="text-slate-400">Low glycemic index carbs from Kithul Flour provide steady energy and fiber
+                        for digestion.</p>
+                </div>
+                <div class="premium-glass p-8 rounded-2xl reveal">
+                    <h3 class="font-bold text-xl mb-4 text-primary">Balanced Sweetness</h3>
+                    <p class="text-slate-400">Natural sweeteners combined with nutrient-dense flours for a healthier
+                        alternative.</p>
+                </div>
+                <div class="premium-glass p-8 rounded-2xl reveal">
+                    <h3 class="font-bold text-xl mb-4 text-primary">Functional Wellness</h3>
+                    <p class="text-slate-400">Medicinal & nutritional benefits delivered in a tasty jelly pudding form.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Advantages -->
+    <section id="advantages" class="py-24 bg-slate-50 dark:bg-slate-950 transition-colors">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 reveal premium-gradient-text">Advantages</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="reveal bg-white dark:bg-slate-900 p-8 rounded-3xl shadow-xl">
+                    <h3 class="text-xl font-bold mb-4">Value-added Herbal Product</h3>
+                    <p class="text-slate-500">Converts Welpenala, a traditional Ayurvedic vine, into a modern
+                        ready-to-eat dessert.</p>
+                </div>
+                <div class="reveal bg-white dark:bg-slate-900 p-8 rounded-3xl shadow-xl">
+                    <h3 class="text-xl font-bold mb-4">Fusion of Health & Taste</h3>
+                    <p class="text-slate-500">Combines herbal wellness with the creaminess of coconut and richness of
+                        kithul flour.</p>
+                </div>
+                <div class="reveal bg-white dark:bg-slate-900 p-8 rounded-3xl shadow-xl">
+                    <h3 class="text-xl font-bold mb-4">Affordable & Accessible</h3>
+                    <p class="text-slate-500">Brings functional foods to the wider market at a low cost.</p>
+                </div>
+                <div class="reveal bg-white dark:bg-slate-900 p-8 rounded-3xl shadow-xl">
+                    <h3 class="text-xl font-bold mb-4">Support Local</h3>
+                    <p class="text-slate-500">Encourages sustainable use of local herbs, empowering farmers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h3 class="text-3xl font-bold premium-gradient-text mb-4">CoCoWeL</h3>
+            <p class="text-slate-400 max-w-md mx-auto mb-8">The future of herbal desserts</p>
+            <div class="border-t border-slate-800 pt-8">
+                <p class="text-slate-500 text-sm">&copy; 2025 Innova Department of Agricultural & Plantational
+                    Engineering OUSL. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="loader.js"></script>
+    <script>
+        // Theme Management
+        const html = document.documentElement;
+        const themeToggles = [document.getElementById('themeToggle'), document.getElementById('mobileThemeToggle')];
+
+        const currentTheme = localStorage.getItem('theme') || 'light';
+        if (currentTheme === 'dark') html.classList.add('dark');
+
+        themeToggles.forEach(btn => {
+            btn?.addEventListener('click', () => {
+                html.classList.toggle('dark');
+                localStorage.setItem('theme', html.classList.contains('dark') ? 'dark' : 'light');
+            });
+        });
+
+        // Navigation Logic
+        const nav = document.getElementById('main-nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2');
+            } else {
+                nav.classList.remove('py-2');
+            }
+        });
+
+        // Reveal Animation on Scroll
+        const reveal = () => {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(el => {
+                const windowHeight = window.innerHeight;
+                const elementTop = el.getBoundingClientRect().top;
+                const elementVisible = 100;
+                if (elementTop < windowHeight - elementVisible) {
+                    el.classList.add('active');
+                }
+            });
+        };
+
+        window.addEventListener('scroll', reveal);
+        window.addEventListener('load', reveal);
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 100;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
